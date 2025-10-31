@@ -1,0 +1,22 @@
+package:
+  name: exablaze
+  version: 2.5.0
+
+source:
+  path: ../..
+
+build:
+  number: 1
+
+requirements:
+  build:
+    - {{ compiler('c') }}
+    - {{ compiler('cxx') }}
+    - make
+  host: []
+  run:
+    - libgcc-ng
+
+about:
+  summary: Cisco ExaNIC userspace libraries (exanic, exasock) with CMake package
+  license: Proprietary
